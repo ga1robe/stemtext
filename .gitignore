@@ -1,0 +1,39 @@
+# Python
+.Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.env
+.vscode/
+.vscode/*.local.json
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Audio outputs
+data/*
+
+# Locally stored input files
+# Odkomentuj, jeżeli nie chcesz publikować plików audio:
+# data/input_audio/*
+
+# Model/cache directories
+.cache/
+
+*cli.txt
+.cache_huggingface/
+.whisper/
