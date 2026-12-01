@@ -69,4 +69,4 @@ stemtext clean_voice.wav --no-isolate --stdout | head -n 20
 
 ## License
 
-Distributed under the Python Software Foundation License / Open-Source guidelines. Check individual component licenses (Demucs, Torch, Faster-Whisper) before commercial deployment.
+Distributed under the Python Software Foundation License / Open-Source guidelines. Check individual component licenses (`Demucs`, `Torch`, `Faster-Whisper`) before commercial deployment.
