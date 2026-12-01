@@ -66,3 +66,7 @@ stemtext clean_voice.wav --no-isolate --stdout | head -n 20
 | `--no-vad` | Disable Silero VAD filtering | `false` |
 | `--stdout` | Write transcript to `stdout` instead of a file | `false` |
 | `-q`, `--quiet` | Suppress non-error status messages | `false` |
+
+## License
+
+Distributed under the Python Software Foundation License / Open-Source guidelines. Check individual component licenses (Demucs, Torch, Faster-Whisper) before commercial deployment.
