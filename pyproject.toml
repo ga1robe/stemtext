@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stemtext"
+version = "0.1.0"
+description = "Lightweight CLI for 2-stem vocal isolation with Demucs and speech transcription via faster-whisper"
+requires-python = ">=3.10"
+dependencies = [
+    "demucs>=4.0.0",
+    "faster-whisper>=1.0.0",
+    "torch",
+]
+
+[project.scripts]
+stemtext = "stemtext.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stemtext*"]
