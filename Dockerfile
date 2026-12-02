@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM python:3.11-slim-bookworm AS runtime
+FROM python:3.11-slim-bookworm AS base
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -30,18 +30,20 @@ RUN --mount=type=cache,target=/root/.cache/pip \
 
 WORKDIR /opt/stemtext
 
-# Kod projektu kopiowany dopiero po instalacji ciężkich zależności.
+# Copy project code only after installing the large dependencies.
 COPY pyproject.toml .
 COPY stemtext/ ./stemtext/
 
 RUN python -m pip install --no-deps --no-build-isolation .
 
-WORKDIR /data
-ENTRYPOINT ["stemtext"]
-
-
-# Obraz do pracy w VS Code; zależności są odziedziczone z runtime.
-FROM runtime AS dev
+# Image for VS Code; dependencies are inherited from the base image.
+FROM base AS dev
 
 WORKDIR /workspace
 ENTRYPOINT ["sleep", "infinity"]
+
+# Keep the runnable image as the default build target.
+FROM base AS runtime
+
+WORKDIR /data
+ENTRYPOINT ["stemtext"]
