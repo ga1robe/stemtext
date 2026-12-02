@@ -25,11 +25,11 @@ pip install --break-system-packages .
 ## Container Build & Run (CPU)
 
 ```/bin/bash
-docker build -t stemtext:cpu .
+/usr/bin/docker build -t stemtext:cpu .
 
-docker run --rm \
+/usr/bin/docker run --rm \
   -v "$PWD:/data" \
-  stemtext:cpu recording.mp3 -l pl -m small -j 4 --segment-seconds 600
+  stemtext:cpu "data/[podcast] Magda Kowalczyk - seria wracam do siebie #afirmacje.wav" -l pl -m small -j 4 --segment-seconds 600
 ```
 
 ## Usage Examples
