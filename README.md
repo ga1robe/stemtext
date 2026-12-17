@@ -51,7 +51,7 @@ stemtext clean_voice.wav --no-isolate --stdout | head -n 20
 ## CLI Flags
 
 | Flag | Description | Default |
-|:-----------|:------------:|------------:|
+| :----------- | :------------: | ------------: |
 | `input` | Input audio or media file path | required |
 | `-o`, `--output` | Output file path | `<input>.<format>` |
 | `-f`, `--format` | Output format: `txt`, `srt`, `vtt`, `json` | `txt` |
@@ -69,4 +69,5 @@ stemtext clean_voice.wav --no-isolate --stdout | head -n 20
 
 ## License
 
-Distributed under the Python Software Foundation License / Open-Source guidelines. Check individual component licenses (`Demucs`, `Torch`, `Faster-Whisper`) before commercial deployment.
+Distributed under the [stemtext Personal Use License](LICENSE).
+Commercial use requires separate written permission from the copyright holder. Check individual component licenses (`Demucs`, `Torch`, `Faster-Whisper`) before commercial deployment.
