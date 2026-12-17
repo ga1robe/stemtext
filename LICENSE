@@ -1,0 +1,15 @@
+stemtext - Personal Use License
+
+Copyright (c) 2026 ga1robe
+
+Permission is granted to individuals to use, study, and modify this project, and to process their own or appropriately licensed audio files for personal, non-commercial purposes.
+
+Commercial use, paid hosting, sale or sublicensing of this project or a
+derivative work, commercial redistribution of this project, and distribution of output packaged for sale require separate written permission from the copyright holder. Distribution of the source or derivatives must retain this license and the copyright notice.
+
+Third-party software and model licenses remain separate and are not granted by this license. This includes, without limitation, the bundled Docker base, FFmpeg, Demucs, Torch, PyTorch, Faster Whisper components, and any bundled soundfont or preset. You are responsible for reviewing and complying with each upstream license and for any model or audio-model weights downloaded or used.
+
+This project does not transfer rights in user-supplied recordings or in
+copyrighted music contained in those recordings. You must hold the rights or permissions needed to process and distribute input and output files.
+
+THE SOFTWARE AND DOCUMENTATION ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.  IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE, DOCUMENTATION, OR THE USE OR OTHER DEALINGS WITH THEM.

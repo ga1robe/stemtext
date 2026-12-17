@@ -25,11 +25,11 @@ pip install --break-system-packages .
 ## Container Build & Run (CPU)
 
 ```/bin/bash
-docker build -t stemtext:cpu .
+/usr/bin/docker build -t stemtext:cpu .
 
-docker run --rm \
+/usr/bin/docker run --rm \
   -v "$PWD:/data" \
-  stemtext:cpu recording.mp3 -l pl -m small -j 4 --segment-seconds 600
+  stemtext:cpu "data/[podcast] Magda Kowalczyk - seria wracam do siebie #afirmacje.wav" -l pl -m small -j 4 --segment-seconds 600
 ```
 
 ## Usage Examples
@@ -51,7 +51,7 @@ stemtext clean_voice.wav --no-isolate --stdout | head -n 20
 ## CLI Flags
 
 | Flag | Description | Default |
-|:-----------|:------------:|------------:|
+| :----------- | :------------: | ------------: |
 | `input` | Input audio or media file path | required |
 | `-o`, `--output` | Output file path | `<input>.<format>` |
 | `-f`, `--format` | Output format: `txt`, `srt`, `vtt`, `json` | `txt` |
@@ -69,4 +69,5 @@ stemtext clean_voice.wav --no-isolate --stdout | head -n 20
 
 ## License
 
-Distributed under the Python Software Foundation License / Open-Source guidelines. Check individual component licenses (`Demucs`, `Torch`, `Faster-Whisper`) before commercial deployment.
+Distributed under the [stemtext Personal Use License](LICENSE).
+Commercial use requires separate written permission from the copyright holder. Check individual component licenses (`Demucs`, `Torch`, `Faster-Whisper`) before commercial deployment.
